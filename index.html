@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forte Engenharia</title>
+    <meta
+      name="description"
+      content="Forte Engenharia - projetos, laudos e consultoria para obras residenciais e comerciais."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a class="brand" href="#topo">
+          <span class="brand__mark">FE</span>
+          <span>Forte Engenharia</span>
+        </a>
+        <nav class="nav">
+          <a href="#atuacao">Atuação</a>
+          <a href="#processo">Processo</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="topo">
+      <section class="hero container">
+        <p class="hero__kicker">Engenharia civil</p>
+        <h1>
+          <span class="hero__line">A força que o seu projeto</span>
+          <span class="hero__line hero__line--strong">precisa.</span>
+        </h1>
+        <p class="hero__lead">
+          A Forte Engenharia atua em projetos, laudos e consultoria para quem quer
+          tomar decisão com segurança técnica e execução organizada.
+        </p>
+        <p class="hero__note">
+          Atendimento próximo, técnico e direto ao ponto, do primeiro contato à
+          entrega final.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--solid" href="#contato">Conversar sobre projeto</a>
+          <a class="btn btn--line" href="#atuacao">Ver atuação</a>
+        </div>
+      </section>
+
+      <section class="section container" id="atuacao">
+        <div class="section__head">
+          <p class="section__kicker">Atuação</p>
+          <h2>Onde a Forte Engenharia agrega valor técnico</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Projetos técnicos</h3>
+            <p>
+              Desenvolvimento de projeto com foco em viabilidade, clareza de
+              execução e atendimento normativo.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Laudos e vistorias</h3>
+            <p>
+              Análise técnica para identificar riscos, registrar condições e
+              orientar medidas corretivas.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Consultoria de obra</h3>
+            <p>
+              Apoio em decisões de reforma e ampliação, reduzindo improviso e
+              retrabalho no canteiro.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--dark" id="processo">
+        <div class="container process">
+          <div class="process__intro">
+            <p class="section__kicker section__kicker--light">Processo</p>
+            <h2>Trabalho direto, sem teatro</h2>
+            <p>
+              O cliente sabe o que será feito, por que será feito e como isso
+              impacta prazo, custo e segurança.
+            </p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span>1</span>
+              <div>
+                <h3>Leitura do cenário</h3>
+                <p>Diagnóstico técnico da situação atual e do objetivo da obra.</p>
+              </div>
+            </li>
+            <li>
+              <span>2</span>
+              <div>
+                <h3>Definição de caminho</h3>
+                <p>Escolha da melhor solução com base técnica e visão prática.</p>
+              </div>
+            </li>
+            <li>
+              <span>3</span>
+              <div>
+                <h3>Entrega aplicável</h3>
+                <p>Documentação objetiva e orientação para executar sem dúvida.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section container">
+        <div class="manifesto">
+          <p>
+            Na Forte Engenharia, cada projeto nasce de uma pergunta simples:
+            "isso é seguro, viável e executável no mundo real?"
+          </p>
+        </div>
+      </section>
+
+      <section class="section container" id="contato">
+        <div class="contact">
+          <div>
+            <p class="section__kicker">Contato</p>
+            <h2>Fale do seu projeto</h2>
+            <p>
+              Conte o cenário da sua obra. A Forte Engenharia retorna com
+              direcionamento inicial e próximo passo claro.
+            </p>
+          </div>
+          <form id="leadForm" class="form">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" type="text" required />
+
+            <label for="telefone">Telefone</label>
+            <input id="telefone" name="telefone" type="tel" required />
+
+            <label for="mensagem">Resumo do projeto</label>
+            <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+            <button class="btn btn--solid" type="submit">Enviar para WhatsApp</button>
+            <small id="formMessage" aria-live="polite"></small>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p><strong>Forte Engenharia</strong> - A FORÇA que o seu projeto PRECISA</p>
+        <p>Projetos, laudos e consultoria para obras residenciais e comerciais</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
